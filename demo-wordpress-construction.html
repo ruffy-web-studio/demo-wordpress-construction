@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BuildRight Construction — We Build It Right</title>
+<meta name="description" content="BuildRight Construction — residential, commercial and renovation projects built on time and on budget.">
+<meta property="og:title" content="BuildRight Construction — We Build It Right">
+<meta property="og:description" content="BuildRight Construction — residential, commercial and renovation projects built on time and on budget.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://picsum.photos/seed/construction-og/1200/630">
+<style>
+:root{--orange:#f97316;--orange2:#ea580c;--char:#1c1917;--char2:#292524;--grey:#78716c;--light:#fafaf9;--white:#fff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Arial Black',Arial,sans-serif;color:var(--char);background:#fff;line-height:1.5}
+p,li,span,input,select,textarea,label{font-family:Arial,Helvetica,sans-serif}
+.demo-badge{position:fixed;top:12px;right:12px;z-index:100;background:#b45309;color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;padding:7px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.demo-note{background:#fffbeb;border-bottom:3px solid var(--orange);color:#92400e;text-align:center;font-size:13px;padding:8px 16px}
+.topbar{background:var(--char);color:#d6d3d1;font-size:13px;padding:8px 0}
+.topbar .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+header{background:var(--white);padding:16px 0;position:sticky;top:0;z-index:50;box-shadow:0 2px 12px rgba(0,0,0,.1)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:26px;letter-spacing:-.5px}.logo span{color:var(--orange)}
+nav a{color:var(--char);text-decoration:none;font-size:14px;font-weight:700;margin-left:22px;text-transform:uppercase}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;font-weight:800;text-decoration:none;padding:14px 30px;border:none;cursor:pointer;font-size:15px;text-transform:uppercase;letter-spacing:.03em}
+.btn:hover{background:var(--orange2)}
+.btn.dark{background:var(--char)}
+.hero{background:linear-gradient(rgba(28,25,23,.8),rgba(28,25,23,.55)),url("https://picsum.photos/seed/construction-hero/1600/800") center/cover,linear-gradient(120deg,#1c1917 55%,#44403c 55%,#f97316 55.4%,#ea580c 100%);color:#fff;padding:90px 0}
+.hero h1{font-size:52px;line-height:1.05;text-transform:uppercase;max-width:640px}
+.hero h1 span{color:var(--orange)}
+.hero p{color:#d6d3d1;font-size:18px;max-width:520px;margin:18px 0 28px}
+.hero .btn{margin-right:12px}
+.stats{background:var(--orange);color:#fff;padding:34px 0}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{font-size:38px;display:block}
+.stats span{font-size:14px;text-transform:uppercase;letter-spacing:.05em}
+section{padding:70px 0}
+section h2{font-size:36px;text-transform:uppercase;margin-bottom:6px}
+section h2 span{color:var(--orange)}
+.kicker{color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.sub{color:var(--grey);margin:10px 0 32px;max-width:620px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filter{padding:11px 22px;border:2px solid var(--char);background:#fff;cursor:pointer;font-weight:800;text-transform:uppercase;font-size:13px}
+.filter.active{background:var(--orange);border-color:var(--orange);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.project{border:1px solid #e7e5e4;overflow:hidden;background:#fff}
+.project .thumb{height:190px;display:flex;align-items:flex-end;padding:16px;color:#fff;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.05em;background-size:cover!important;background-position:center}
+.p1{background:linear-gradient(135deg,#57534e,#a8a29e)}
+.p2{background:linear-gradient(135deg,#ea580c,#fdba74)}
+.p3{background:linear-gradient(135deg,#1c1917,#57534e)}
+.p4{background:linear-gradient(135deg,#0c4a6e,#38bdf8)}
+.p5{background:linear-gradient(135deg,#78350f,#f59e0b)}
+.p6{background:linear-gradient(135deg,#292524,#78716c)}
+.project .body{padding:20px}
+.project h3{font-size:19px;margin-bottom:6px}
+.project p{color:var(--grey);font-size:14px}
+.tag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:12px;font-weight:800;padding:4px 10px;text-transform:uppercase;margin-bottom:10px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service{background:var(--char);color:#fff;padding:30px;border-top:5px solid var(--orange)}
+.service h3{margin-bottom:10px;font-size:20px}
+.service p{color:#d6d3d1;font-size:15px}
+.service .num{font-size:44px;color:var(--orange);opacity:.9}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:step}
+.step{border:2px solid #e7e5e4;padding:24px;text-align:center}
+.step b{font-size:40px;color:var(--orange);display:block}
+.step h4{margin:8px 0;font-size:16px}
+.step p{color:var(--grey);font-size:14px}
+.quote{background:var(--light)}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+label{font-weight:700;font-size:14px;display:block;margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d6d3d1;font-size:15px;background:#fff}
+.quote-info{background:var(--char);color:#fff;padding:32px}
+.quote-info h3{margin-bottom:14px}
+.quote-info p{color:#d6d3d1;margin-bottom:12px}
+.quote-info ul{margin-left:18px;color:#d6d3d1}
+.quote-info li{margin-bottom:8px}
+.success{display:none;background:#dcfce7;border:1px solid #22c55e;color:#166534;padding:14px;margin-top:16px;font-size:15px}
+footer{background:var(--char);color:#a8a29e;padding:36px 0;font-size:14px}
+footer b{color:#fff}
+.video-sec{max-width:860px;margin:0 auto}
+.video-sec video{width:100%;display:block;border:4px solid var(--orange)}
+.video-sec p{color:var(--grey);margin-top:14px}
+.foot-map{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#292524}
+.foot-map .map{height:220px;background:url("https://picsum.photos/seed/construction-map/800/600") center/cover,linear-gradient(135deg,#44403c,#78716c);display:flex;align-items:center;justify-content:center}
+.foot-map .map span{background:var(--orange);color:#fff;font-weight:800;padding:10px 18px;text-transform:uppercase;font-size:13px;letter-spacing:.05em}
+.foot-map .info{padding:36px 32px}
+.foot-map .info a{color:#fdba74;text-decoration:none}
+.foot-bottom{background:#0c0a09;color:#a8a29e;padding:18px 0;text-align:center;font-size:13px}
+.foot-bottom a{color:#fdba74;text-decoration:none}
+.wa-float{position:fixed;bottom:22px;right:22px;z-index:200;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.3);transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:860px){.hero h1{font-size:34px}.hero{background:linear-gradient(rgba(28,25,23,.8),rgba(28,25,23,.55)),url("https://picsum.photos/seed/construction-hero/1600/800") center/cover,linear-gradient(135deg,#1c1917,#44403c)}.grid,.services{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.stats .wrap{grid-template-columns:1fr 1fr}.quote-grid{grid-template-columns:1fr}nav a{margin-left:12px}.foot-map{grid-template-columns:1fr}}
+
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.post{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.post img{width:100%;height:180px;object-fit:cover;display:block}
+.post .body{padding:22px}
+.post .date{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f97316;font-weight:700}
+.post h3{font-size:20px;margin:8px 0}
+.post p{color:#78716c;font-size:15px}
+.post details{margin-top:12px;font-size:15px;color:#78716c}
+.post summary{cursor:pointer;font-weight:700;color:#f97316}
+.incl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;text-align:left}
+.incl{background:#fff;border-radius:12px;padding:20px;box-shadow:0 4px 14px rgba(0,0,0,.06);border-top:3px solid #f97316}
+.incl h3{font-size:17px;margin-bottom:6px}
+.incl h3::before{content:"✓ ";color:#f97316}
+.incl p{color:#78716c;font-size:14px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:22px 0 6px}
+.share-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;color:#fff!important;text-decoration:none;font-weight:700;font-size:14px;font-family:'Segoe UI',Arial,sans-serif}
+.share-fb{background:#1877F2}.share-x{background:#111}.share-wa{background:#25D366}.share-ig{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888)}
+.map-wrap{margin-top:28px}
+.map-wrap iframe{width:100%;height:320px;border:0;border-radius:12px;display:block}
+.news-strip{max-width:1100px;margin:0 auto 40px;padding:36px 20px;background:#1c1917;border-radius:14px;text-align:center;color:#fff}
+.news-strip h3{font-size:26px;margin-bottom:8px}
+.news-strip p{opacity:.92;margin-bottom:18px}
+.news-strip form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.news-strip input{padding:12px 16px;border:0;border-radius:999px;min-width:260px;font-size:15px;font-family:inherit}
+.news-strip button{background:#f97316;color:#f97316TXT;border:0;border-radius:999px;padding:12px 28px;font-weight:700;cursor:pointer;font-size:15px;font-family:inherit}
+.news-ok{display:none;margin-top:14px;font-weight:700;background:rgba(255,255,255,.18);border-radius:10px;padding:12px}
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.shop-item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);text-align:left}
+.shop-item img{width:100%;height:170px;object-fit:cover;display:block}
+.shop-item .body{padding:20px}
+.shop-item h3{font-size:20px;margin-bottom:6px}
+.shop-item p{color:#78716c;font-size:15px}
+.shop-item .price{font-size:20px;font-weight:700;color:#f97316;margin:8px 0 12px}
+.cart-bar{margin-top:24px;background:#fff;border:2px dashed #f97316;border-radius:12px;padding:18px;text-align:center;font-size:16px}
+</style>
+</head>
+<body>
+<div class="demo-badge">DEMO WEBSITE</div>
+<div class="demo-note">This is a demo website built by Ruffy Web Studio to show what your business website could look like.</div>
+<div class="topbar"><div class="wrap"><span>Mon–Sat: 7:00 AM – 6:00 PM</span><span>Call: +1 (555) 020-3040 &nbsp;|&nbsp; quotes@buildright-demo.example</span></div></div>
+<header><div class="wrap nav"><div class="logo">BUILD<span>RIGHT</span></div><nav><a href="#projects">Projects</a><a href="#services">Services</a><a href="#process">Process</a><a href="#quote">Get a Quote</a></nav></div></header>
+
+<section class="hero"><div class="wrap"><h1>We Build It <span>Right.</span><br>First Time.</h1><p>Residential, commercial and renovation projects delivered on time, on budget — with zero shortcuts and a 10-year workmanship guarantee.</p><a class="btn" href="#quote">Get a Free Quote</a><a class="btn dark" href="#projects">See Our Work</a></div></section>
+
+<div class="stats"><div class="wrap"><div><b>240+</b><span>Projects Done</span></div><div><b>22</b><span>Years Building</span></div><div><b>98%</b><span>On-Time Delivery</span></div><div><b>10yr</b><span>Workmanship Guarantee</span></div></div></div>
+
+<section id="projects"><div class="wrap"><p class="kicker">Our Work</p><h2>Recent <span>Projects</span></h2><p class="sub">Filter the gallery by project type to see the kind of work we do best.</p>
+<div class="filters"><button class="filter active" onclick="filterProjects('all',event)">All</button><button class="filter" onclick="filterProjects('residential',event)">Residential</button><button class="filter" onclick="filterProjects('commercial',event)">Commercial</button><button class="filter" onclick="filterProjects('renovation',event)">Renovation</button></div>
+<div class="grid" id="projectGrid">
+<div class="project" data-cat="residential"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-1/800/600') center/cover,linear-gradient(135deg,#57534e,#a8a29e)">Residential</div><div class="body"><span class="tag">Residential</span><h3>Maple Grove Family Home</h3><p>4-bed modern family home, 2,800 sq ft. Completed in 9 months.</p></div></div>
+<div class="project" data-cat="commercial"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-2/800/600') center/cover,linear-gradient(135deg,#ea580c,#fdba74)">Commercial</div><div class="body"><span class="tag">Commercial</span><h3>Harbour Office Block</h3><p>6-storey office building with ground-floor retail. 14 months.</p></div></div>
+<div class="project" data-cat="renovation"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-3/800/600') center/cover,linear-gradient(135deg,#1c1917,#57534e)">Renovation</div><div class="body"><span class="tag">Renovation</span><h3>Victorian Terrace Restoration</h3><p>Full structural restoration and modern interior refit.</p></div></div>
+<div class="project" data-cat="residential"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-4/800/600') center/cover,linear-gradient(135deg,#0c4a6e,#38bdf8)">Residential</div><div class="body"><span class="tag">Residential</span><h3>Lakeside Villa</h3><p>Contemporary lakeside villa with glass facade and pool.</p></div></div>
+<div class="project" data-cat="commercial"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-5/800/600') center/cover,linear-gradient(135deg,#78350f,#f59e0b)">Commercial</div><div class="body"><span class="tag">Commercial</span><h3>Northgate Retail Park</h3><p>12-unit retail park with parking for 300 cars.</p></div></div>
+<div class="project" data-cat="renovation"><div class="thumb" style="background:url('https://picsum.photos/seed/construction-6/800/600') center/cover,linear-gradient(135deg,#292524,#78716c)">Renovation</div><div class="body"><span class="tag">Renovation</span><h3>Old Mill Loft Conversion</h3><p>Historic mill converted into 8 designer loft apartments.</p></div></div>
+</div><p id="noResults" style="display:none;color:#78716c;margin-top:16px">No projects in this category yet.</p></div></section>
+
+<section id="services" style="background:#fafaf9"><div class="wrap"><p class="kicker">What We Do</p><h2><span>Our Services</span></h2><p class="sub">From the first drawing to the final handover, one team handles it all.</p>
+<div class="services">
+<div class="service"><div class="num">01</div><h3>New Builds</h3><p>Custom homes and commercial buildings, built from the ground up with full project management.</p></div>
+<div class="service"><div class="num">02</div><h3>Renovations</h3><p>Extensions, loft conversions and full property refurbishments that add real value.</p></div>
+<div class="service"><div class="num">03</div><h3>Commercial Fit-Outs</h3><p>Offices, shops and restaurants fitted out fast, with minimal disruption to your business.</p></div>
+<div class="service"><div class="num">04</div><h3>Design &amp; Build</h3><p>Architects, engineers and builders in one team — one contract, one point of contact.</p></div>
+<div class="service"><div class="num">05</div><h3>Project Management</h3><p>Budgets, schedules, permits and trades managed for you, with weekly photo updates.</p></div>
+<div class="service"><div class="num">06</div><h3>Maintenance &amp; Repairs</h3><p>Roofing, plumbing, plastering and snagging — fixed properly, with our 10-year guarantee.</p></div>
+</div></div></section>
+
+<section id="process"><div class="wrap"><p class="kicker">How It Works</p><h2>From Idea To <span>Keys</span></h2><p class="sub">A clear four-step process — you always know what happens next.</p>
+<div class="process"><div class="step"><b>1</b><h4>Site Visit</h4><p>We visit, measure and listen to exactly what you want.</p></div><div class="step"><b>2</b><h4>Quote &amp; Plan</h4><p>Fixed written quote, timeline and drawings — no hidden costs.</p></div><div class="step"><b>3</b><h4>Build</h4><p>Weekly photo updates and a dedicated site manager.</p></div><div class="step"><b>4</b><h4>Handover</h4><p>Snagging done, keys handed over, 10-year guarantee begins.</p></div></div></div></section>
+
+<section id="film"><div class="wrap"><p class="kicker">Watch Us Work</p><h2>From Ground <span>To Roof</span></h2><p class="sub">Press play to watch a construction site take shape in time-lapse — the same steady, on-schedule progress you get on every BuildRight project.</p>
+<div class="video-sec">
+<video controls preload="metadata" poster="https://picsum.photos/seed/construction-video/800/450">
+  <source src="https://videos.pexels.com/video-files/5674342/5674342-hd_1920_1080_30fps.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+<p>Video: a time-lapse of a construction site, filmed by Pexels.</p>
+</div></div></section>
+
+<section id="blog"><div class="wrap">
+<p class="kicker">From The Blog</p><h2>Building <span>Notes</span></h2><p class="sub">Honest advice from our site managers — new posts every month.</p><div class="blog-grid">
+<article class="post">
+<img src="https://picsum.photos/seed/construction-blog-1/800/600" alt="How Long Does A House Extension Really Take?" loading="lazy">
+<div class="body"><div class="date">9 Dec 2026</div><h3>How Long Does A House Extension Really Take?</h3><p>Most extensions take 3 to 6 months on site — but the full journey starts months earlier.</p>
+<details><summary>Read more</summary><p>Planning, drawings and permits usually take 8 to 12 weeks before a single brick is laid. Then the build itself depends on size, ground conditions and weather. A fixed written timeline from your builder is the best protection against surprises.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/construction-blog-2/800/600" alt="New Build vs Renovation: Which Is Right For You?" loading="lazy">
+<div class="body"><div class="date">27 Nov 2026</div><h3>New Build vs Renovation: Which Is Right For You?</h3><p>A fresh start or a new life for an old place? The honest pros and cons of both.</p>
+<details><summary>Read more</summary><p>A new build gives you exactly what you want, but needs land and full planning. A renovation is often cheaper and faster, but old buildings hide surprises. Get a structural survey before you decide — it is the cheapest insurance you will ever buy.</p></details></div>
+</article>
+<article class="post">
+<img src="https://picsum.photos/seed/construction-blog-3/800/600" alt="10 Things To Check Before You Hire A Builder" loading="lazy">
+<div class="body"><div class="date">14 Nov 2026</div><h3>10 Things To Check Before You Hire A Builder</h3><p>Licence, insurance, references, a written quote — the checklist that protects your money.</p>
+<details><summary>Read more</summary><p>Always check insurance and past work, get everything in writing, and never pay large sums upfront. A good builder welcomes the questions; a bad one rushes you past them.</p></details></div>
+</article>
+</div>
+</div></section>
+
+<section id="included"><div class="wrap">
+<p class="kicker">Your Website, Complete</p><h2>What's Included In Your Website</h2><p class="sub">Every website we build comes with all of this included — and this demo page already shows it working.</p><div class="incl-grid">
+<div class="incl"><h3>Fully Responsive Design</h3><p>Looks perfect on phones, tablets and desktops — try resizing this page.</p></div>
+<div class="incl"><h3>Blog Integration</h3><p>A built-in blog with real posts — see the blog section on this page.</p></div>
+<div class="incl"><h3>Social Media Sharing</h3><p>One-tap share buttons for Facebook, X, WhatsApp and Instagram — try them below.</p></div>
+<div class="incl"><h3>Google Maps Integration</h3><p>An embedded map so customers can find the business — see it below.</p></div>
+<div class="incl"><h3>Custom Contact Form</h3><p>Request a quote with the form below — with an instant on-screen confirmation.</p></div>
+<div class="incl"><h3>Online Booking & E-Commerce</h3><p>Request a fixed written quote online with the form below — a working demo of the online quoting your own website can have.</p></div>
+<div class="incl"><h3>Free SEO</h3><p>Title, meta description and Open Graph tags are already set on this page, so Google and social media show it properly.</p></div>
+<div class="incl"><h3>Speed Optimization</h3><p>Lightweight code and optimised images, so pages load fast on any connection.</p></div>
+<div class="incl"><h3>User-Friendly Admin Panel</h3><p>Update text, photos and prices yourself from a simple dashboard — no coding needed.</p></div>
+<div class="incl"><h3>Theme Customization</h3><p>Colours, fonts and layout matched to your brand.</p></div>
+<div class="incl"><h3>24/7 Support</h3><p>Help whenever you need it, day or night.</p></div>
+<div class="incl"><h3>Newsletter & Opt-In</h3><p>A newsletter signup form is on this page — join the list below.</p></div>
+<div class="incl"><h3>Aesthetic Professional Layout</h3><p>A modern, clean design that makes your business look its best.</p></div>
+</div>
+<p style="text-align:center;margin:28px 0 0;font-weight:700">Share this page:</p>
+<div class="share-row">
+<a class="share-btn share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-construction.html" target="_blank" rel="noopener">Facebook</a>
+<a class="share-btn share-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-construction.html&text=BuildRight%20Construction%20%E2%80%94%20We%20Build%20It%20Right" target="_blank" rel="noopener">X</a>
+<a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=Check%20out%20this%20demo%20website%3A%20https%3A%2F%2Fruffy-web-studio.github.io%2Fruffy-web-studio-website%2Fdemo-wordpress-construction.html" target="_blank" rel="noopener">WhatsApp</a>
+<a class="share-btn share-ig" href="https://www.instagram.com/ruffy_web_studio/" target="_blank" rel="noopener">Instagram</a>
+</div>
+<p style="text-align:center;color:MUTED;font-size:14px">The buttons above open each network's share dialog for this demo page. Instagram opens our studio profile, as Instagram has no web share dialog.</p>
+<div class="map-wrap">
+<h3 style="text-align:center;margin-bottom:12px">Find Us On The Map</h3>
+<iframe src="https://maps.google.com/maps?q=Manchester%20UK&output=embed" loading="lazy" title="Map — Manchester, UK — where our yard and head office are based" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<p style="text-align:center;color:MUTED;font-size:14px;margin-top:10px">Manchester, UK — where our yard and head office are based</p>
+</div>
+</div></section>
+
+<section id="quote" class="quote"><div class="wrap quote-grid"><div>
+<h2>Request A <span>Quote</span></h2><p class="sub">Tell us about your project and we will reply with a free, no-obligation estimate within 48 hours.</p>
+<form onsubmit="return sendQuote(event)">
+<label for="qname">Full name</label><input id="qname" required placeholder="Your name">
+<label for="qphone">Phone</label><input id="qphone" type="tel" required placeholder="+1 555 000 0000">
+<label for="qtype">Project type</label><select id="qtype"><option>Residential — New Build</option><option>Residential — Extension</option><option>Commercial</option><option>Renovation</option></select>
+<label for="qbudget">Budget range</label><select id="qbudget"><option>Under $50,000</option><option>$50,000 – $150,000</option><option>$150,000 – $500,000</option><option>Over $500,000</option></select>
+<label for="qmsg">Project details</label><textarea id="qmsg" rows="4" placeholder="Location, size, timeline..."></textarea>
+<button class="btn" type="submit" style="margin-top:20px">Send Quote Request</button>
+<div class="success" id="quoteSuccess"></div></form></div>
+<div class="quote-info"><h3>Why Get A Quote From Us?</h3><p>Every quote includes:</p><ul><li>Free site visit and measurements</li><li>Fixed written price — no hidden extras</li><li>Clear timeline with weekly updates</li><li>Fully licensed and insured team</li><li>10-year workmanship guarantee</li></ul><p style="margin-top:20px">Prefer to talk? Call <b style="color:#fff">+1 (555) 020-3040</b> Mon–Sat, 7 AM – 6 PM.</p></div></div></section>
+
+<section class="news-strip"><div class="news-inner">
+<h3>Building Tips In Your Inbox</h3>
+<p>One short email a month — project ideas, costs and honest building advice.</p>
+<form onsubmit="return subscribeNews(event)">
+<input type="email" id="newsEmail2" required placeholder="Your email address">
+<button type="submit">Subscribe</button>
+</form>
+<div class="news-ok" id="newsOk"></div>
+</div></section>
+
+<footer>
+  <div class="foot-map">
+    <div class="map"><span>📍 Find Us — Manchester</span></div>
+    <div class="info">
+      <p><b>BUILDRIGHT CONSTRUCTION</b></p>
+      <p style="margin-top:10px">24 Industrial Way, Manchester &nbsp;|&nbsp; quotes@buildright-demo.example &nbsp;|&nbsp; +1 (555) 020-3040</p>
+      <p style="margin-top:10px">Mon–Sat: 7:00 AM – 6:00 PM</p>
+      <p style="margin-top:14px">Built by Ruffy Web Studio — <a href="https://www.fiverr.com/ruffy_web_studi/build-a-fast-mobile-friendly-business-website" target="_blank" rel="noopener">Hire Me on Fiverr</a> &nbsp;·&nbsp; <a href="mailto:ruffy18121618@gmail.com">ruffy18121618@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/ruffy_web_studio" target="_blank" rel="noopener">@ruffy_web_studio</a> &nbsp;·&nbsp; <a href="https://wa.me/923053702871" target="_blank" rel="noopener">WhatsApp</a></p>
+    </div>
+  </div>
+  <div class="foot-bottom"><a href="https://ruffy-web-studio.github.io/ruffy-web-studio-website/" target="_blank" rel="noopener">Demo Website By Ruffy Web Studio</a> — this is a sample design, not a real business. &nbsp;|&nbsp; © 2026 BuildRight Construction (Demo)</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923053702871?text=Hello%2C%20I%20saw%20the%20BuildRight%20Construction%20demo%20website%20and%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<script>
+function filterProjects(cat,ev){
+  document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active')});
+  ev.target.classList.add('active');
+  var shown=0;
+  document.querySelectorAll('.project').forEach(function(p){
+    var ok=(cat==='all'||p.dataset.cat===cat);
+    p.style.display=ok?'':'none'; if(ok) shown++;
+  });
+  document.getElementById('noResults').style.display=shown?'none':'block';
+}
+function sendQuote(e){
+  e.preventDefault();
+  var name=document.getElementById('qname').value;
+  var type=document.getElementById('qtype').value;
+  var box=document.getElementById('quoteSuccess');
+  box.style.display='block';
+  box.textContent='Thank you, '+name+'! Your '+type+' quote request has been received. Our estimating team will contact you within 48 hours.';
+  e.target.reset(); return false;
+}
+function subscribeNews(e){e.preventDefault();var box=document.getElementById('newsOk');box.style.display='block';box.textContent='Thank you! You are on the list — watch your inbox for our next update.';e.target.reset();return false;}
+</script>
+</body>
+</html>
